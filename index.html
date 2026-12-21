@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>你的名字 · Name — 个人学术主页</title>
+<meta name="description" content="北京师范大学学生个人学术主页：研究方向、动态与发表。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ============ 顶部导航 ============ -->
+<header class="site-header">
+  <a class="brand" href="#home">N<span class="brand-dot">·</span>Lab</a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+    <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+    <span class="sr-only">打开菜单</span>
+  </button>
+  <nav class="site-nav" id="siteNav" aria-label="主导航">
+    <a href="#home"><span class="nav-en">HOME</span><span class="nav-zh">首页</span></a>
+    <a href="#about"><span class="nav-en">ABOUT</span><span class="nav-zh">关于</span></a>
+    <a href="#research"><span class="nav-en">RESEARCH</span><span class="nav-zh">研究</span></a>
+    <a href="#news"><span class="nav-en">NEWS</span><span class="nav-zh">动态</span></a>
+    <a href="#publications"><span class="nav-en">PUBLICATIONS</span><span class="nav-zh">发表</span></a>
+    <a href="#guestbook"><span class="nav-en">GUESTBOOK</span><span class="nav-zh">留言板</span></a>
+    <a href="#contact"><span class="nav-en">CONTACT</span><span class="nav-zh">联系</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <p class="hero-kicker mono">PERSONAL ACADEMIC HOMEPAGE · 个人学术主页</p>
+    <h1 class="hero-wordmark">
+      <span class="hero-name-zh">你的名字</span>
+      <span class="hero-name-en">Your Name</span>
+    </h1>
+    <div class="hero-block">
+      <p class="hero-tagline">Undergraduate Student, College of Chemistry<br>Beijing Normal University</p>
+      <p class="hero-tagline-zh">北京师范大学化学学院本科生<br>对辐射化学、高分子与材料科学充满好奇。</p>
+    </div>
+    <a class="hero-scroll mono" href="#about" aria-label="向下滚动到关于">SCROLL ↓ 下滑</a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-index mono">01</span>
+      <h2><span class="title-en">ABOUT</span><span class="title-zh">关于我</span></h2>
+    </div>
+    <div class="section-body two-col">
+      <p class="lead-en">I am an undergraduate student at Beijing Normal University. My current interests lie at the interface of chemistry, materials and biomedicine — learning how molecular design can be turned into materials that matter.</p>
+      <p class="lead-zh">我是北京师范大学的一名本科生，目前对化学、材料与生物医学的交叉领域感兴趣，关注如何以“应用导向的分子设计”发展有实际价值的功能材料。本页面用于记录我的学习、科研训练与成长动态。</p>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="section" id="research">
+    <div class="section-head">
+      <span class="section-index mono">02</span>
+      <h2><span class="title-en">RESEARCH INTERESTS</span><span class="title-zh">研究兴趣</span></h2>
+    </div>
+    <div class="section-body">
+      <ul class="interest-list">
+        <li class="interest-item">
+          <span class="interest-no mono">R1</span>
+          <div>
+            <h3>辐射化学与辐射防护材料</h3>
+            <p class="mono">Radiation chemistry &amp; radioprotective materials</p>
+          </div>
+        </li>
+        <li class="interest-item">
+          <span class="interest-no mono">R2</span>
+          <div>
+            <h3>高分子合成与自组装</h3>
+            <p class="mono">Polymer synthesis &amp; self-assembly</p>
+          </div>
+        </li>
+        <li class="interest-item">
+          <span class="interest-no mono">R3</span>
+          <div>
+            <h3>生物医用纳米材料</h3>
+            <p class="mono">Biomedical nanomaterials</p>
+          </div>
+        </li>
+      </ul>
+      <p class="note mono">// 以上是示例方向，请替换为你自己的兴趣关键词。</p>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section class="section" id="news">
+    <div class="section-head">
+      <span class="section-index mono">03</span>
+      <h2><span class="title-en">RECENT NEWS</span><span class="title-zh">近期动态</span></h2>
+    </div>
+    <div class="section-body">
+      <div id="newsList"><!-- 由 assets/data.js 渲染 --></div>
+      <p class="note mono">// 新增动态：在 assets/data.js 的 NEWS 数组顶部复制一条、改文字即可，页面自动更新。</p>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="section" id="publications">
+    <div class="section-head">
+      <span class="section-index mono">04</span>
+      <h2><span class="title-en">PUBLICATIONS</span><span class="title-zh">发表与成果</span></h2>
+    </div>
+    <div class="section-body">
+      <ol class="pub-list" id="pubList"><!-- 由 assets/data.js 渲染 --></ol>
+      <p class="note mono">// 暂无发表也很正常：可放课程项目、竞赛、报告。编辑 assets/data.js 的 PUBLICATIONS 数组。</p>
+    </div>
+  </section>
+
+  <!-- ============ GUESTBOOK ============ -->
+  <section class="section" id="guestbook">
+    <div class="section-head">
+      <span class="section-index mono">05</span>
+      <h2><span class="title-en">GUESTBOOK</span><span class="title-zh">留言板</span></h2>
+    </div>
+    <div class="section-body">
+      <p class="guestbook-note">欢迎在此留下你的足迹：交流问题、交换链接、约咖啡都行。使用 GitHub 账号登录后即可留言，内容存储在本仓库的 Discussions 中。</p>
+
+      <!--
+        Giscus 留言板启用步骤（只需一次）：
+        1. 仓库 Settings → General → Features → 勾选 Discussions
+        2. 打开 https://giscus.app ，输入你的 用户名/仓库名 ，它会自动检测并给出两个 ID
+        3. 把下面 data-repo、data-repo-id、data-category-id 的占位值替换成你的真实值
+        4. push 后即生效
+      -->
+      <div class="giscus-container">
+        <script src="https://giscus.app/client.js"
+          data-repo="你的用户名/你的仓库名"
+          data-repo-id="在此填入_repo_id"
+          data-category="General"
+          data-category-id="在此填入_category_id"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="light"
+          data-lang="zh-CN"
+          crossorigin="anonymous"
+          async>
+        </script>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="section-head">
+      <span class="section-index mono">06</span>
+      <h2><span class="title-en">GET IN TOUCH</span><span class="title-zh">联系我</span></h2>
+    </div>
+    <div class="section-body contact-grid">
+      <div>
+        <p class="mono contact-label">EMAIL · 邮箱</p>
+        <p><a class="contact-link" href="mailto:yourname@mail.bnu.edu.cn">yourname@mail.bnu.edu.cn</a></p>
+      </div>
+      <div>
+        <p class="mono contact-label">ADDRESS · 地址</p>
+        <p>College of Chemistry, Beijing Normal University<br>Xinjiekouwaidajie 19, Beijing, 100875</p>
+      </div>
+      <div>
+        <p class="mono contact-label">LINKS · 链接</p>
+        <p><a class="contact-link" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>　<a class="contact-link" href="https://scholar.google.com" target="_blank" rel="noopener">Google 
